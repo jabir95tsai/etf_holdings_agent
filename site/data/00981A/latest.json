@@ -1,14 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T01:11:14",
+  "generated_at": "2026-12-01T03:57:49",
   "etf": {
     "code": "00981A",
     "name": "統一台灣高息動能"
   },
   "dates": {
-    "current": "2026-11-27",
-    "previous": "2026-11-26",
+    "current": "2026-11-30",
+    "previous": "2026-11-27",
     "available": [
+      "2026-11-30",
       "2026-11-27",
       "2026-11-26",
       "2026-11-25",
@@ -70,59 +71,59 @@
   "source": {
     "source_used": "moneydj",
     "last_run": {
-      "run_at": "2026-11-28T01:10:41",
+      "run_at": "2026-12-01T03:56:24",
       "status": "ok",
-      "message": "new=0 sold=0 inc=1 dec=1",
+      "message": "new=1 sold=1 inc=8 dec=1",
       "source_used": "moneydj",
-      "data_date": "2026-11-27",
+      "data_date": "2026-11-30",
       "rows_count": 52,
-      "report_file": "00981A_diff_2026-11-27.md"
+      "report_file": "00981A_diff_2026-11-30.md"
     }
   },
   "summary": {
     "current_count": 52,
     "previous_count": 52,
-    "new_count": 0,
-    "sold_count": 0,
-    "increased_count": 1,
+    "new_count": 1,
+    "sold_count": 1,
+    "increased_count": 8,
     "decreased_count": 1,
-    "top_increased_weight": "6805 富世達 (+1.0 bp)",
-    "top_decreased_weight": "8046 南電 (-65.0 bp)",
-    "top_increased_shares": "6805 富世達 (+76,000)",
-    "top_decreased_shares": "8046 南電 (-2,467,000)"
+    "top_increased_weight": "2454 聯發科 (+89.0 bp)",
+    "top_decreased_weight": "8046 南電 (-13.0 bp)",
+    "top_increased_shares": "2618 長榮航 (+2,424,000)",
+    "top_decreased_shares": "8046 南電 (-515,000)"
   },
-  "brief": "今日持股 52 檔，新建倉 0 檔、清倉 0 檔，增持 1 檔、減持 1 檔。最大買進為 6805 富世達（+1.23 億）；最大賣出為 8046 南電（-17.59 億）。",
+  "brief": "今日持股 52 檔，新建倉 1 檔、清倉 1 檔，增持 8 檔、減持 1 檔。最大買進為 2454 聯發科（+18.18 億）；最大賣出為 8046 南電（-3.85 億）。",
   "highlights": {
     "top_buy": {
-      "stock_code": "6805",
-      "stock_name": "富世達",
-      "delta_shares": 76000,
-      "delta_shares_label": "+76,000",
-      "current_weight_pct": 1.09,
-      "previous_weight_pct": 1.08,
-      "delta_weight_bp": 1.0000000000000009,
-      "estimated_change_amount": 123120000.0,
-      "estimated_change_amount_label": "+1.23 億",
-      "close_price": 1620.0
+      "stock_code": "2454",
+      "stock_name": "聯發科",
+      "delta_shares": 455000,
+      "delta_shares_label": "+455,000",
+      "current_weight_pct": 8.65,
+      "previous_weight_pct": 7.76,
+      "delta_weight_bp": 89.00000000000006,
+      "estimated_change_amount": 1817725000.0,
+      "estimated_change_amount_label": "+18.18 億",
+      "close_price": 3995.0
     },
     "top_sell": {
       "stock_code": "8046",
       "stock_name": "南電",
-      "delta_shares": -2467000,
-      "delta_shares_label": "-2,467,000",
-      "current_weight_pct": 0.88,
-      "previous_weight_pct": 1.53,
-      "delta_weight_bp": -65.0,
-      "estimated_change_amount": -1758971000.0,
-      "estimated_change_amount_label": "-17.59 億",
-      "close_price": 713.0
+      "delta_shares": -515000,
+      "delta_shares_label": "-515,000",
+      "current_weight_pct": 0.75,
+      "previous_weight_pct": 0.88,
+      "delta_weight_bp": -13.0,
+      "estimated_change_amount": -384705000.0,
+      "estimated_change_amount_label": "-3.85 億",
+      "close_price": 747.0
     }
   },
   "quality": {
     "scrape_ok": true,
     "is_new_data": true,
     "rows_count": 52,
-    "weight_total": 88.82,
+    "weight_total": 92.25,
     "weight_total_ok": true,
     "missing_codes": 0,
     "missing_names": 0,
@@ -133,46 +134,210 @@
     "notes": []
   },
   "sections": {
-    "new_positions": [],
-    "sold_out": [],
+    "new_positions": [
+      {
+        "stock_code": "3105",
+        "stock_name": "穩懋",
+        "previous_shares": null,
+        "current_shares": 853000,
+        "delta_shares": null,
+        "previous_weight_pct": null,
+        "current_weight_pct": 0.14,
+        "delta_weight_pct": null,
+        "delta_weight_bp": null,
+        "change_type": "New Position",
+        "close_price": 488.5,
+        "estimated_change_amount": 416690500.0,
+        "abs_delta_weight_rank": 31,
+        "abs_delta_shares_rank": 10,
+        "delta_shares_label": null,
+        "estimated_change_amount_label": "+4.17 億"
+      }
+    ],
+    "sold_out": [
+      {
+        "stock_code": "3376",
+        "stock_name": "新日興",
+        "previous_shares": 1000,
+        "current_shares": null,
+        "delta_shares": null,
+        "previous_weight_pct": 0.0,
+        "current_weight_pct": null,
+        "delta_weight_pct": null,
+        "delta_weight_bp": null,
+        "change_type": "Sold Out",
+        "close_price": 89.5,
+        "estimated_change_amount": -89500.0,
+        "abs_delta_weight_rank": 32,
+        "abs_delta_shares_rank": 11,
+        "delta_shares_label": null,
+        "estimated_change_amount_label": "-9 萬"
+      }
+    ],
     "increased": [
       {
-        "stock_code": "6805",
-        "stock_name": "富世達",
-        "previous_shares": 1801000,
-        "current_shares": 1877000,
-        "delta_shares": 76000,
-        "previous_weight_pct": 1.08,
-        "current_weight_pct": 1.09,
-        "delta_weight_pct": 0.010000000000000009,
-        "delta_weight_bp": 1.0000000000000009,
+        "stock_code": "2618",
+        "stock_name": "長榮航",
+        "previous_shares": 9527000,
+        "current_shares": 11951000,
+        "delta_shares": 2424000,
+        "previous_weight_pct": 0.16,
+        "current_weight_pct": 0.2,
+        "delta_weight_pct": 0.04000000000000001,
+        "delta_weight_bp": 4.000000000000001,
         "change_type": "Increased",
-        "close_price": 1620.0,
-        "estimated_change_amount": 123120000.0,
-        "abs_delta_weight_rank": 20,
+        "close_price": 49.95,
+        "estimated_change_amount": 121078800.0,
+        "abs_delta_weight_rank": 18,
+        "abs_delta_shares_rank": 1,
+        "delta_shares_label": "+2,424,000",
+        "estimated_change_amount_label": "+1.21 億"
+      },
+      {
+        "stock_code": "3711",
+        "stock_name": "日月光投控",
+        "previous_shares": 22105000,
+        "current_shares": 24525000,
+        "delta_shares": 2420000,
+        "previous_weight_pct": 4.09,
+        "current_weight_pct": 4.73,
+        "delta_weight_pct": 0.6400000000000006,
+        "delta_weight_bp": 64.00000000000006,
+        "change_type": "Increased",
+        "close_price": 563.0,
+        "estimated_change_amount": 1362460000.0,
+        "abs_delta_weight_rank": 2,
         "abs_delta_shares_rank": 2,
-        "delta_shares_label": "+76,000",
-        "estimated_change_amount_label": "+1.23 億"
+        "delta_shares_label": "+2,420,000",
+        "estimated_change_amount_label": "+13.62 億"
+      },
+      {
+        "stock_code": "6278",
+        "stock_name": "台表科",
+        "previous_shares": 1000,
+        "current_shares": 1531000,
+        "delta_shares": 1530000,
+        "previous_weight_pct": 0.0,
+        "current_weight_pct": 0.1,
+        "delta_weight_pct": 0.1,
+        "delta_weight_bp": 10.0,
+        "change_type": "Increased",
+        "close_price": 184.0,
+        "estimated_change_amount": 281520000.0,
+        "abs_delta_weight_rank": 10,
+        "abs_delta_shares_rank": 3,
+        "delta_shares_label": "+1,530,000",
+        "estimated_change_amount_label": "+2.82 億"
+      },
+      {
+        "stock_code": "2454",
+        "stock_name": "聯發科",
+        "previous_shares": 5861000,
+        "current_shares": 6316000,
+        "delta_shares": 455000,
+        "previous_weight_pct": 7.76,
+        "current_weight_pct": 8.65,
+        "delta_weight_pct": 0.8900000000000006,
+        "delta_weight_bp": 89.00000000000006,
+        "change_type": "Increased",
+        "close_price": 3995.0,
+        "estimated_change_amount": 1817725000.0,
+        "abs_delta_weight_rank": 1,
+        "abs_delta_shares_rank": 5,
+        "delta_shares_label": "+455,000",
+        "estimated_change_amount_label": "+18.18 億"
+      },
+      {
+        "stock_code": "6271",
+        "stock_name": "同欣電",
+        "previous_shares": 3310000,
+        "current_shares": 3510000,
+        "delta_shares": 200000,
+        "previous_weight_pct": 0.22,
+        "current_weight_pct": 0.25,
+        "delta_weight_pct": 0.03,
+        "delta_weight_bp": 3.0,
+        "change_type": "Increased",
+        "close_price": 204.0,
+        "estimated_change_amount": 40800000.0,
+        "abs_delta_weight_rank": 21,
+        "abs_delta_shares_rank": 6,
+        "delta_shares_label": "+200,000",
+        "estimated_change_amount_label": "+4080 萬"
+      },
+      {
+        "stock_code": "3017",
+        "stock_name": "奇鋐",
+        "previous_shares": 7542000,
+        "current_shares": 7732000,
+        "delta_shares": 190000,
+        "previous_weight_pct": 7.61,
+        "current_weight_pct": 8.01,
+        "delta_weight_pct": 0.39999999999999947,
+        "delta_weight_bp": 39.99999999999994,
+        "change_type": "Increased",
+        "close_price": 3020.0,
+        "estimated_change_amount": 573800000.0,
+        "abs_delta_weight_rank": 3,
+        "abs_delta_shares_rank": 7,
+        "delta_shares_label": "+190,000",
+        "estimated_change_amount_label": "+5.74 億"
+      },
+      {
+        "stock_code": "1560",
+        "stock_name": "中砂",
+        "previous_shares": 200000,
+        "current_shares": 350000,
+        "delta_shares": 150000,
+        "previous_weight_pct": 0.05,
+        "current_weight_pct": 0.09,
+        "delta_weight_pct": 0.039999999999999994,
+        "delta_weight_bp": 3.9999999999999996,
+        "change_type": "Increased",
+        "close_price": 720.0,
+        "estimated_change_amount": 108000000.0,
+        "abs_delta_weight_rank": 19,
+        "abs_delta_shares_rank": 8,
+        "delta_shares_label": "+150,000",
+        "estimated_change_amount_label": "+1.08 億"
+      },
+      {
+        "stock_code": "2383",
+        "stock_name": "台光電",
+        "previous_shares": 4172000,
+        "current_shares": 4256000,
+        "delta_shares": 84000,
+        "previous_weight_pct": 5.41,
+        "current_weight_pct": 5.79,
+        "delta_weight_pct": 0.3799999999999999,
+        "delta_weight_bp": 37.999999999999986,
+        "change_type": "Increased",
+        "close_price": 3965.0,
+        "estimated_change_amount": 333060000.0,
+        "abs_delta_weight_rank": 4,
+        "abs_delta_shares_rank": 9,
+        "delta_shares_label": "+84,000",
+        "estimated_change_amount_label": "+3.33 億"
       }
     ],
     "decreased": [
       {
         "stock_code": "8046",
         "stock_name": "南電",
-        "previous_shares": 5898000,
-        "current_shares": 3431000,
-        "delta_shares": -2467000,
-        "previous_weight_pct": 1.53,
-        "current_weight_pct": 0.88,
-        "delta_weight_pct": -0.65,
-        "delta_weight_bp": -65.0,
+        "previous_shares": 3431000,
+        "current_shares": 2916000,
+        "delta_shares": -515000,
+        "previous_weight_pct": 0.88,
+        "current_weight_pct": 0.75,
+        "delta_weight_pct": -0.13,
+        "delta_weight_bp": -13.0,
         "change_type": "Decreased",
-        "close_price": 713.0,
-        "estimated_change_amount": -1758971000.0,
-        "abs_delta_weight_rank": 1,
-        "abs_delta_shares_rank": 1,
-        "delta_shares_label": "-2,467,000",
-        "estimated_change_amount_label": "-17.59 億"
+        "close_price": 747.0,
+        "estimated_change_amount": -384705000.0,
+        "abs_delta_weight_rank": 8,
+        "abs_delta_shares_rank": 4,
+        "delta_shares_label": "-515,000",
+        "estimated_change_amount_label": "-3.85 億"
       }
     ],
     "top_holdings": [
@@ -181,90 +346,90 @@
         "previous_rank": 1,
         "stock_code": "2330",
         "stock_name": "台積電",
-        "current_weight_pct": 15.85,
-        "previous_weight_pct": 15.4,
-        "delta_weight_bp": 44.99999999999993
+        "current_weight_pct": 15.8,
+        "previous_weight_pct": 15.85,
+        "delta_weight_bp": -4.999999999999893
       },
       {
         "current_rank": 2,
         "previous_rank": 2,
         "stock_code": "2454",
         "stock_name": "聯發科",
-        "current_weight_pct": 7.76,
-        "previous_weight_pct": 7.71,
-        "delta_weight_bp": 4.999999999999982
+        "current_weight_pct": 8.65,
+        "previous_weight_pct": 7.76,
+        "delta_weight_bp": 89.00000000000006
       },
       {
         "current_rank": 3,
         "previous_rank": 3,
         "stock_code": "3017",
         "stock_name": "奇鋐",
-        "current_weight_pct": 7.61,
-        "previous_weight_pct": 7.49,
-        "delta_weight_bp": 12.00000000000001
+        "current_weight_pct": 8.01,
+        "previous_weight_pct": 7.61,
+        "delta_weight_bp": 39.99999999999994
       },
       {
         "current_rank": 4,
         "previous_rank": 4,
         "stock_code": "2383",
         "stock_name": "台光電",
-        "current_weight_pct": 5.41,
-        "previous_weight_pct": 5.42,
-        "delta_weight_bp": -0.9999999999999787
+        "current_weight_pct": 5.79,
+        "previous_weight_pct": 5.41,
+        "delta_weight_bp": 37.999999999999986
       },
       {
         "current_rank": 5,
-        "previous_rank": 6,
+        "previous_rank": 5,
         "stock_code": "3037",
         "stock_name": "欣興",
-        "current_weight_pct": 4.59,
-        "previous_weight_pct": 4.51,
-        "delta_weight_bp": 8.000000000000007
+        "current_weight_pct": 4.8,
+        "previous_weight_pct": 4.59,
+        "delta_weight_bp": 20.999999999999996
       },
       {
         "current_rank": 6,
-        "previous_rank": 5,
-        "stock_code": "2345",
-        "stock_name": "智邦",
-        "current_weight_pct": 4.51,
-        "previous_weight_pct": 4.64,
-        "delta_weight_bp": -12.99999999999999
+        "previous_rank": 9,
+        "stock_code": "3711",
+        "stock_name": "日月光投控",
+        "current_weight_pct": 4.73,
+        "previous_weight_pct": 4.09,
+        "delta_weight_bp": 64.00000000000006
       },
       {
         "current_rank": 7,
-        "previous_rank": 8,
+        "previous_rank": 7,
         "stock_code": "3653",
         "stock_name": "健策",
-        "current_weight_pct": 4.48,
-        "previous_weight_pct": 4.16,
-        "delta_weight_bp": 32.00000000000003
+        "current_weight_pct": 4.56,
+        "previous_weight_pct": 4.48,
+        "delta_weight_bp": 7.999999999999918
       },
       {
         "current_rank": 8,
-        "previous_rank": 7,
-        "stock_code": "FITXN12",
-        "stock_name": "台指期貨 2026/12",
-        "current_weight_pct": 4.34,
-        "previous_weight_pct": 4.3,
-        "delta_weight_bp": 4.0000000000000036
+        "previous_rank": 6,
+        "stock_code": "2345",
+        "stock_name": "智邦",
+        "current_weight_pct": 4.47,
+        "previous_weight_pct": 4.51,
+        "delta_weight_bp": -4.0000000000000036
       },
       {
         "current_rank": 9,
-        "previous_rank": 10,
-        "stock_code": "3711",
-        "stock_name": "日月光投控",
-        "current_weight_pct": 4.09,
-        "previous_weight_pct": 4.01,
-        "delta_weight_bp": 8.000000000000007
+        "previous_rank": 8,
+        "stock_code": "FITXN12",
+        "stock_name": "台指期貨 2026/12",
+        "current_weight_pct": 4.34,
+        "previous_weight_pct": 4.34,
+        "delta_weight_bp": 0.0
       },
       {
         "current_rank": 10,
-        "previous_rank": 9,
+        "previous_rank": 10,
         "stock_code": "6223",
         "stock_name": "旺矽",
-        "current_weight_pct": 3.98,
-        "previous_weight_pct": 4.11,
-        "delta_weight_bp": -13.000000000000034
+        "current_weight_pct": 4.17,
+        "previous_weight_pct": 3.98,
+        "delta_weight_bp": 18.999999999999993
       }
     ]
   },
@@ -273,145 +438,145 @@
       "rank": 1,
       "stock_code": "2330",
       "stock_name": "台積電",
-      "weight_pct": 15.85,
+      "weight_pct": 15.8,
       "shares": 20216000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 2,
       "stock_code": "2454",
       "stock_name": "聯發科",
-      "weight_pct": 7.76,
-      "shares": 5861000,
+      "weight_pct": 8.65,
+      "shares": 6316000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 3,
       "stock_code": "3017",
       "stock_name": "奇鋐",
-      "weight_pct": 7.61,
-      "shares": 7542000,
+      "weight_pct": 8.01,
+      "shares": 7732000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 4,
       "stock_code": "2383",
       "stock_name": "台光電",
-      "weight_pct": 5.41,
-      "shares": 4172000,
+      "weight_pct": 5.79,
+      "shares": 4256000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 5,
       "stock_code": "3037",
       "stock_name": "欣興",
-      "weight_pct": 4.59,
+      "weight_pct": 4.8,
       "shares": 19739000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 6,
-      "stock_code": "2345",
-      "stock_name": "智邦",
-      "weight_pct": 4.51,
-      "shares": 8056000,
+      "stock_code": "3711",
+      "stock_name": "日月光投控",
+      "weight_pct": 4.73,
+      "shares": 24525000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 7,
       "stock_code": "3653",
       "stock_name": "健策",
-      "weight_pct": 4.48,
+      "weight_pct": 4.56,
       "shares": 2552000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 8,
+      "stock_code": "2345",
+      "stock_name": "智邦",
+      "weight_pct": 4.47,
+      "shares": 8056000,
+      "raw_source": "moneydj",
+      "scraped_at": "2026-12-01T03:54:45"
+    },
+    {
+      "rank": 9,
       "stock_code": "FITXN12",
       "stock_name": "台指期貨 2026/12",
       "weight_pct": 4.34,
       "shares": 1533,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
-    },
-    {
-      "rank": 9,
-      "stock_code": "3711",
-      "stock_name": "日月光投控",
-      "weight_pct": 4.09,
-      "shares": 22105000,
-      "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 10,
       "stock_code": "6223",
       "stock_name": "旺矽",
-      "weight_pct": 3.98,
+      "weight_pct": 4.17,
       "shares": 2813000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 11,
       "stock_code": "2308",
       "stock_name": "台達電",
-      "weight_pct": 3.28,
+      "weight_pct": 3.24,
       "shares": 8106000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 12,
       "stock_code": "2368",
       "stock_name": "金像電",
-      "weight_pct": 3.08,
+      "weight_pct": 3.22,
       "shares": 9220000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 13,
       "stock_code": "2327",
       "stock_name": "國巨*",
-      "weight_pct": 2.91,
+      "weight_pct": 3.01,
       "shares": 23519000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 14,
       "stock_code": "3665",
       "stock_name": "貿聯-KY",
-      "weight_pct": 2.71,
+      "weight_pct": 2.81,
       "shares": 4489848,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 15,
-      "stock_code": "6274",
-      "stock_name": "台燿",
-      "weight_pct": 2.0,
-      "shares": 7342000,
+      "stock_code": "3443",
+      "stock_name": "創意",
+      "weight_pct": 2.02,
+      "shares": 1052000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 16,
-      "stock_code": "3443",
-      "stock_name": "創意",
-      "weight_pct": 1.93,
-      "shares": 1052000,
+      "stock_code": "6274",
+      "stock_name": "台燿",
+      "weight_pct": 2.01,
+      "shares": 7342000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 17,
@@ -420,52 +585,52 @@
       "weight_pct": 1.9,
       "shares": 60392000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 18,
       "stock_code": "6669",
       "stock_name": "緯穎",
-      "weight_pct": 1.9,
+      "weight_pct": 1.88,
       "shares": 3162561,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 19,
       "stock_code": "6805",
       "stock_name": "富世達",
-      "weight_pct": 1.09,
+      "weight_pct": 1.15,
       "shares": 1877000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 20,
-      "stock_code": "8046",
-      "stock_name": "南電",
-      "weight_pct": 0.88,
-      "shares": 3431000,
+      "stock_code": "3231",
+      "stock_name": "緯創",
+      "weight_pct": 0.82,
+      "shares": 14258000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 21,
-      "stock_code": "3231",
-      "stock_name": "緯創",
-      "weight_pct": 0.83,
-      "shares": 14258000,
+      "stock_code": "8046",
+      "stock_name": "南電",
+      "weight_pct": 0.75,
+      "shares": 2916000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 22,
       "stock_code": "5274",
       "stock_name": "信驊",
-      "weight_pct": 0.71,
+      "weight_pct": 0.75,
       "shares": 206900,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 23,
@@ -474,34 +639,34 @@
       "weight_pct": 0.5,
       "shares": 7506450,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 24,
       "stock_code": "6510",
       "stock_name": "精測",
-      "weight_pct": 0.4,
+      "weight_pct": 0.42,
       "shares": 470000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 25,
       "stock_code": "2317",
       "stock_name": "鴻海",
-      "weight_pct": 0.37,
+      "weight_pct": 0.36,
       "shares": 4637000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 26,
       "stock_code": "8996",
       "stock_name": "高力",
-      "weight_pct": 0.32,
+      "weight_pct": 0.34,
       "shares": 981000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 27,
@@ -510,133 +675,133 @@
       "weight_pct": 0.28,
       "shares": 5027000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 28,
-      "stock_code": "2891",
-      "stock_name": "中信金",
-      "weight_pct": 0.23,
-      "shares": 9355000,
+      "stock_code": "6271",
+      "stock_name": "同欣電",
+      "weight_pct": 0.25,
+      "shares": 3510000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 29,
-      "stock_code": "6271",
-      "stock_name": "同欣電",
+      "stock_code": "2891",
+      "stock_name": "中信金",
       "weight_pct": 0.22,
-      "shares": 3310000,
+      "shares": 9355000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 30,
       "stock_code": "2618",
       "stock_name": "長榮航",
-      "weight_pct": 0.16,
-      "shares": 9527000,
+      "weight_pct": 0.2,
+      "shares": 11951000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 31,
-      "stock_code": "6191",
-      "stock_name": "精成科",
-      "weight_pct": 0.1,
-      "shares": 3921000,
+      "stock_code": "3105",
+      "stock_name": "穩懋",
+      "weight_pct": 0.14,
+      "shares": 853000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 32,
       "stock_code": "4979",
       "stock_name": "華星光",
-      "weight_pct": 0.09,
+      "weight_pct": 0.1,
       "shares": 957000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 33,
-      "stock_code": "6515",
-      "stock_name": "穎崴",
-      "weight_pct": 0.08,
-      "shares": 69000,
+      "stock_code": "6278",
+      "stock_name": "台表科",
+      "weight_pct": 0.1,
+      "shares": 1531000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 34,
+      "stock_code": "6191",
+      "stock_name": "精成科",
+      "weight_pct": 0.1,
+      "shares": 3921000,
+      "raw_source": "moneydj",
+      "scraped_at": "2026-12-01T03:54:45"
+    },
+    {
+      "rank": 35,
+      "stock_code": "6515",
+      "stock_name": "穎崴",
+      "weight_pct": 0.09,
+      "shares": 69000,
+      "raw_source": "moneydj",
+      "scraped_at": "2026-12-01T03:54:45"
+    },
+    {
+      "rank": 36,
+      "stock_code": "1560",
+      "stock_name": "中砂",
+      "weight_pct": 0.09,
+      "shares": 350000,
+      "raw_source": "moneydj",
+      "scraped_at": "2026-12-01T03:54:45"
+    },
+    {
+      "rank": 37,
       "stock_code": "8358",
       "stock_name": "金居",
       "weight_pct": 0.06,
       "shares": 654000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
-    },
-    {
-      "rank": 35,
-      "stock_code": "1560",
-      "stock_name": "中砂",
-      "weight_pct": 0.05,
-      "shares": 200000,
-      "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
-    },
-    {
-      "rank": 36,
-      "stock_code": "1590",
-      "stock_name": "亞德客-KY",
-      "weight_pct": 0.03,
-      "shares": 78000,
-      "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
-    },
-    {
-      "rank": 37,
-      "stock_code": "2002",
-      "stock_name": "中鋼",
-      "weight_pct": 0.03,
-      "shares": 5163000,
-      "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 38,
-      "stock_code": "2313",
-      "stock_name": "華通",
-      "weight_pct": 0.03,
-      "shares": 501000,
-      "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
-    },
-    {
-      "rank": 39,
       "stock_code": "6187",
       "stock_name": "萬潤",
       "weight_pct": 0.03,
       "shares": 121000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
+    },
+    {
+      "rank": 39,
+      "stock_code": "1590",
+      "stock_name": "亞德客-KY",
+      "weight_pct": 0.03,
+      "shares": 78000,
+      "raw_source": "moneydj",
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 40,
-      "stock_code": "5347",
-      "stock_name": "世界",
-      "weight_pct": 0.0,
-      "shares": 1000,
+      "stock_code": "2002",
+      "stock_name": "中鋼",
+      "weight_pct": 0.03,
+      "shares": 5163000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 41,
-      "stock_code": "6278",
-      "stock_name": "台表科",
-      "weight_pct": 0.0,
-      "shares": 1000,
+      "stock_code": "2313",
+      "stock_name": "華通",
+      "weight_pct": 0.03,
+      "shares": 501000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 42,
@@ -645,7 +810,7 @@
       "weight_pct": 0.0,
       "shares": 1000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 43,
@@ -654,7 +819,7 @@
       "weight_pct": 0.0,
       "shares": 1000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 44,
@@ -663,7 +828,7 @@
       "weight_pct": 0.0,
       "shares": 1000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 45,
@@ -672,7 +837,7 @@
       "weight_pct": 0.0,
       "shares": 1000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 46,
@@ -681,7 +846,7 @@
       "weight_pct": 0.0,
       "shares": 5000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 47,
@@ -690,7 +855,7 @@
       "weight_pct": 0.0,
       "shares": 40000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 48,
@@ -699,7 +864,7 @@
       "weight_pct": 0.0,
       "shares": 1000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 49,
@@ -708,7 +873,7 @@
       "weight_pct": 0.0,
       "shares": 1000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 50,
@@ -717,7 +882,7 @@
       "weight_pct": 0.0,
       "shares": 1000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 51,
@@ -726,25 +891,32 @@
       "weight_pct": 0.0,
       "shares": 2000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     },
     {
       "rank": 52,
-      "stock_code": "3376",
-      "stock_name": "新日興",
+      "stock_code": "5347",
+      "stock_name": "世界",
       "weight_pct": 0.0,
       "shares": 1000,
       "raw_source": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-12-01T03:54:45"
     }
   ],
   "history": [
+    {
+      "date": "2026-11-30",
+      "rows_count": 52,
+      "weight_total": 92.25,
+      "source_used": "moneydj",
+      "scraped_at": "2026-12-01T03:54:45"
+    },
     {
       "date": "2026-11-27",
       "rows_count": 52,
       "weight_total": 88.82,
       "source_used": "moneydj",
-      "scraped_at": "2026-11-28T01:09:50"
+      "scraped_at": "2026-11-28T05:52:16"
     },
     {
       "date": "2026-11-26",
@@ -1135,18 +1307,17 @@
   "ai_analysis": {
     "provider": "rule_based",
     "model": null,
-    "generated_at": "2026-11-28T01:11:14",
-    "headline": "00981A 今日持股 52 檔，新建倉 0、清倉 0，增持 1、減持 1。",
+    "generated_at": "2026-12-01T03:57:49",
+    "headline": "00981A 今日持股 52 檔，新建倉 1、清倉 1，增持 8、減持 1。",
     "bullets": [
-      "最大買進觀察為 6805 富世達，估值變化 +1.23 億。",
-      "最大賣出觀察為 8046 南電，估值變化 -17.59 億。",
-      "前十大中權重變化最大的是 2330 台積電，變化 +45.0 bp。"
+      "最大買進觀察為 2454 聯發科，估值變化 +18.18 億。",
+      "最大賣出觀察為 8046 南電，估值變化 -3.85 億。",
+      "前十大中權重變化最大的是 2454 聯發科，變化 +89.0 bp。"
     ],
     "watchlist": [
-      "6805 富世達",
+      "2454 聯發科",
       "8046 南電",
       "2330 台積電",
-      "2454 聯發科",
       "3017 奇鋐"
     ],
     "risk_notes": [
