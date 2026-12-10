@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T03:59:46",
+  "generated_at": "2026-12-10T23:45:35",
   "etfs": [
     {
       "code": "0050",
@@ -19,8 +19,8 @@
     {
       "code": "00981A",
       "name": "統一台灣高息動能",
-      "latest_date": "2026-12-09",
-      "previous_date": "2026-12-08",
+      "latest_date": "2026-12-10",
+      "previous_date": "2026-12-09",
       "path": "data/00981A/latest.json"
     }
   ]
